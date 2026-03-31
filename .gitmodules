@@ -1,0 +1,12 @@
+[submodule "littlefs"]
+	path = littlefs
+	url = https://github.com/2ck/littlefs.git
+[submodule "spiffs"]
+	path = spiffs
+	url = https://github.com/pellepl/spiffs.git
+[submodule "yaffs2"]
+	path = yaffs2
+	url = https://github.com/Aleph-One-Ltd/yaffs2.git
+[submodule "NF2FS"]
+	path = NF2FS
+	url = https://github.com/2ck/NF2FS.git

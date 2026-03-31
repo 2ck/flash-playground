@@ -1,0 +1,21 @@
+diff --git a/core/yaffs_guts.h b/core/yaffs_guts.h
+index 74ded0b..b63798a 100644
+--- a/core/yaffs_guts.h
++++ b/core/yaffs_guts.h
+@@ -79,13 +79,9 @@
+ /* Binary data version stamps */
+ #define YAFFS_SUMMARY_VERSION		1
+ 
+-#ifdef CONFIG_YAFFS_UNICODE
+-#define YAFFS_MAX_NAME_LENGTH		127
+-#define YAFFS_MAX_ALIAS_LENGTH		79
+-#else
+-#define YAFFS_MAX_NAME_LENGTH		255
+-#define YAFFS_MAX_ALIAS_LENGTH		159
+-#endif
++/* Shorter maximum lengths so yaffs_obj_hdr fits into small (256B) pages */
++#define YAFFS_MAX_NAME_LENGTH		89
++#define YAFFS_MAX_ALIAS_LENGTH		53
+ 
+ #define YAFFS_SHORT_NAME_LENGTH		15
+ 
