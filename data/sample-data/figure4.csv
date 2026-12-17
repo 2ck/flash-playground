@@ -1,0 +1,373 @@
+# [INFO]: Flash size: 134217728 Bytes (2^27)
+# [INFO]: Number of pages (256 B): 524288 (2^19)
+# [INFO]: Number of sectors (4096 B): 32768 (2^15)
+# [INFO]: Supports byte-wise reads and byte-wise writes
+fs,run,op,size,B_r,B_w,B_e,B_free
+# [INFO]: op = read
+R2F2fullECC, fresh, read, 1024, 1419, 0, 0, 133953792
+# BCH: u32 en=0 de=19 | path en=0 de=1 | data_page en=0 de=4
+R2F2fullECC, fresh, read, 4096, 5167, 0, 0, 133950208
+# BCH: u32 en=0 de=55 | path en=0 de=1 | data_page en=0 de=16
+R2F2fullECC, fresh, read, 32768, 40143, 0, 0, 133917184
+# BCH: u32 en=0 de=391 | path en=0 de=1 | data_page en=0 de=128
+R2F2fullECC, fresh, read, 131072, 160059, 0, 0, 133804288
+# BCH: u32 en=0 de=1543 | path en=0 de=1 | data_page en=0 de=512
+R2F2fullECC, fresh, read, 524288, 676127, 0, 0, 133350656
+# BCH: u32 en=0 de=10250 | path en=0 de=1 | data_page en=0 de=2048
+R2F2fullECC, fresh, read, 1048576, 1352047, 0, 0, 132747008
+# BCH: u32 en=0 de=20490 | path en=0 de=1 | data_page en=0 de=4096
+R2F2fullECC, fresh, read, 4194304, 5407071, 0, 0, 129123072
+# BCH: u32 en=0 de=81930 | path en=0 de=1 | data_page en=0 de=16384
+R2F2fullECC, fresh, read, 8388608, 10813935, 0, 0, 124292096
+# BCH: u32 en=0 de=163850 | path en=0 de=1 | data_page en=0 de=32768
+R2F2fullECC, fresh, read, 16777216, 21627667, 0, 0, 114629120
+# BCH: u32 en=0 de=327690 | path en=0 de=1 | data_page en=0 de=65536
+R2F2fullECC, fresh, read, 25165824, 32440891, 0, 0, 104966656
+# BCH: u32 en=0 de=491530 | path en=0 de=1 | data_page en=0 de=98304
+R2F2fullECC, fresh, read, 33554432, 43254623, 0, 0, 95303424
+# BCH: u32 en=0 de=655370 | path en=0 de=1 | data_page en=0 de=131072
+# [INFO]: op = write
+R2F2fullECC, fresh, write, 1024, 1471, 1311, 0, 133953792
+# BCH: u32 en=6 de=23 | path en=1 de=1 | data_page en=4 de=4
+R2F2fullECC, fresh, write, 4096, 5227, 4715, 0, 133950208
+# BCH: u32 en=10 de=60 | path en=1 de=1 | data_page en=16 de=16
+R2F2fullECC, fresh, write, 32768, 40267, 36427, 0, 133917184
+# BCH: u32 en=42 de=404 | path en=1 de=1 | data_page en=128 de=128
+R2F2fullECC, fresh, write, 131072, 160399, 145135, 0, 133804288
+# BCH: u32 en=150 de=1583 | path en=1 de=1 | data_page en=512 de=512
+R2F2fullECC, fresh, write, 524288, 677503, 580253, 0, 133350656
+# BCH: u32 en=595 de=10404 | path en=1 de=1 | data_page en=2048 de=2048
+R2F2fullECC, fresh, write, 1048576, 1354615, 1160154, 0, 132747008
+# BCH: u32 en=1181 de=20791 | path en=1 de=1 | data_page en=4096 de=4096
+R2F2fullECC, fresh, write, 4194304, 5416943, 4639685, 0, 129123072
+# BCH: u32 en=4707 de=83116 | path en=1 de=1 | data_page en=16384 de=16384
+R2F2fullECC, fresh, write, 8388608, 10833815, 9279018, 0, 124292096
+# BCH: u32 en=9405 de=166215 | path en=1 de=1 | data_page en=32768 de=32768
+R2F2fullECC, fresh, write, 16777216, 21668543, 18557728, 0, 114629120
+# BCH: u32 en=18805 de=332414 | path en=1 de=1 | data_page en=65536 de=65536
+R2F2fullECC, fresh, write, 25165824, 32504287, 27836431, 0, 104966656
+# BCH: u32 en=28203 de=498613 | path en=1 de=1 | data_page en=98304 de=98304
+R2F2fullECC, fresh, write, 33554432, 43341679, 37115141, 0, 95303424
+# BCH: u32 en=37603 de=664812 | path en=1 de=1 | data_page en=131072 de=131072
+# [INFO]: op = read
+R2F2fullECC, aged, read, 1024, 2699, 0, 0, 994048
+# BCH: u32 en=0 de=19 | path en=0 de=11 | data_page en=0 de=4
+R2F2fullECC, aged, read, 4096, 6447, 0, 0, 990464
+# BCH: u32 en=0 de=55 | path en=0 de=11 | data_page en=0 de=16
+R2F2fullECC, aged, read, 32768, 41423, 0, 0, 957440
+# BCH: u32 en=0 de=391 | path en=0 de=11 | data_page en=0 de=128
+R2F2fullECC, aged, read, 131072, 161339, 0, 0, 844544
+# BCH: u32 en=0 de=1543 | path en=0 de=11 | data_page en=0 de=512
+R2F2fullECC, aged, read, 524288, 677407, 0, 0, 2806784
+# BCH: u32 en=0 de=10250 | path en=0 de=11 | data_page en=0 de=2048
+R2F2fullECC, aged, read, 1048576, 1353327, 0, 0, 2203136
+# BCH: u32 en=0 de=20490 | path en=0 de=11 | data_page en=0 de=4096
+R2F2fullECC, aged, read, 4194304, 5408351, 0, 0, 999424
+# BCH: u32 en=0 de=81930 | path en=0 de=11 | data_page en=0 de=16384
+R2F2fullECC, aged, read, 8388608, 10815215, 0, 0, 1000448
+# BCH: u32 en=0 de=163850 | path en=0 de=11 | data_page en=0 de=32768
+R2F2fullECC, aged, read, 16777216, 21628947, 0, 0, 1005568
+# BCH: u32 en=0 de=327690 | path en=0 de=11 | data_page en=0 de=65536
+R2F2fullECC, aged, read, 25165824, 32442171, 0, 0, 1011200
+# BCH: u32 en=0 de=491530 | path en=0 de=11 | data_page en=0 de=98304
+R2F2fullECC, aged, read, 33554432, 43255903, 0, 0, 1016064
+# BCH: u32 en=0 de=655370 | path en=0 de=11 | data_page en=0 de=131072
+# [INFO]: op = write
+R2F2fullECC, aged, write, 1024, 4071, 1311, 0, 994048
+# BCH: u32 en=6 de=23 | path en=1 de=21 | data_page en=4 de=4
+R2F2fullECC, aged, write, 4096, 7827, 4715, 0, 990464
+# BCH: u32 en=10 de=60 | path en=1 de=21 | data_page en=16 de=16
+R2F2fullECC, aged, write, 32768, 42867, 36427, 0, 957440
+# BCH: u32 en=42 de=404 | path en=1 de=21 | data_page en=128 de=128
+R2F2fullECC, aged, write, 131072, 162999, 145135, 0, 844544
+# BCH: u32 en=150 de=1583 | path en=1 de=21 | data_page en=512 de=512
+R2F2fullECC, aged, write, 524288, 710163, 601591, 2428928, 2806784
+# BCH: u32 en=1187 de=11324 | path en=1 de=21 | data_page en=2048 de=2048
+R2F2fullECC, aged, write, 1048576, 1387275, 1181492, 2428928, 2203136
+# BCH: u32 en=1773 de=21711 | path en=1 de=21 | data_page en=4096 de=4096
+R2F2fullECC, aged, write, 4194304, 5513156, 4682361, 4861952, 999424
+# BCH: u32 en=5891 de=85121 | path en=1 de=21 | data_page en=16384 de=16384
+R2F2fullECC, aged, write, 8388608, 11049314, 9364370, 9719808, 1000448
+# BCH: u32 en=11773 de=170390 | path en=1 de=21 | data_page en=32768 de=32768
+R2F2fullECC, aged, write, 16777216, 22128198, 18728432, 19439616, 1005568
+# BCH: u32 en=23541 de=340929 | path en=1 de=21 | data_page en=65536 de=65536
+R2F2fullECC, aged, write, 25165824, 33234223, 28092619, 29159424, 1011200
+# BCH: u32 en=35309 de=511783 | path en=1 de=21 | data_page en=98304 de=98304
+R2F2fullECC, aged, write, 33554432, 44312667, 37456681, 38879232, 1016064
+# BCH: u32 en=47077 de=682418 | path en=1 de=21 | data_page en=131072 de=131072
+# [INFO]: op = read
+R2F2metaECC, fresh, read, 1024, 1323, 0, 0, 133954048
+# BCH: u32 en=0 de=19 | path en=0 de=1 
+R2F2metaECC, fresh, read, 4096, 4779, 0, 0, 133950976
+# BCH: u32 en=0 de=55 | path en=0 de=1 
+R2F2metaECC, fresh, read, 32768, 37063, 0, 0, 133922304
+# BCH: u32 en=0 de=391 | path en=0 de=1 
+R2F2metaECC, fresh, read, 131072, 147751, 0, 0, 133823232
+# BCH: u32 en=0 de=1543 | path en=0 de=1 
+R2F2metaECC, fresh, read, 524288, 626899, 0, 0, 133426176
+# BCH: u32 en=0 de=10250 | path en=0 de=1 
+R2F2metaECC, fresh, read, 1048576, 1253595, 0, 0, 132897792
+# BCH: u32 en=0 de=20490 | path en=0 de=1 
+R2F2metaECC, fresh, read, 4194304, 5013771, 0, 0, 129727488
+# BCH: u32 en=0 de=81930 | path en=0 de=1 
+R2F2metaECC, fresh, read, 8388608, 10027339, 0, 0, 125499904
+# BCH: u32 en=0 de=163850 | path en=0 de=1 
+R2F2metaECC, fresh, read, 16777216, 20054475, 0, 0, 117044992
+# BCH: u32 en=0 de=327690 | path en=0 de=1 
+R2F2metaECC, fresh, read, 25165824, 30081611, 0, 0, 108590080
+# BCH: u32 en=0 de=491530 | path en=0 de=1 
+R2F2metaECC, fresh, read, 33554432, 40108747, 0, 0, 100134656
+# BCH: u32 en=0 de=655370 | path en=0 de=1 
+# [INFO]: op = write
+R2F2metaECC, fresh, write, 1024, 1375, 1215, 0, 133954048
+# BCH: u32 en=6 de=23 | path en=0 de=1 
+R2F2metaECC, fresh, write, 4096, 4831, 4287, 0, 133950976
+# BCH: u32 en=6 de=59 | path en=0 de=1 
+R2F2metaECC, fresh, write, 32768, 37171, 33267, 0, 133922304
+# BCH: u32 en=34 de=402 | path en=0 de=1 
+R2F2metaECC, fresh, write, 131072, 148051, 132627, 0, 133823232
+# BCH: u32 en=130 de=1578 | path en=0 de=1 
+R2F2metaECC, fresh, write, 524288, 628123, 530265, 0, 133426176
+# BCH: u32 en=519 de=10385 | path en=0 de=1 
+R2F2metaECC, fresh, write, 1048576, 1255867, 1060222, 0, 132897792
+# BCH: u32 en=1033 de=20754 | path en=0 de=1 
+R2F2metaECC, fresh, write, 4194304, 5022415, 4239964, 0, 129727488
+# BCH: u32 en=4117 de=82968 | path en=0 de=1 
+R2F2metaECC, fresh, write, 8388608, 10044703, 8479620, 0, 125499904
+# BCH: u32 en=8229 de=165920 | path en=0 de=1 
+R2F2metaECC, fresh, write, 16777216, 20090047, 16958932, 0, 117044992
+# BCH: u32 en=16453 de=331824 | path en=0 de=1 
+R2F2metaECC, fresh, write, 25165824, 30136415, 25438244, 0, 108590080
+# BCH: u32 en=24677 de=497728 | path en=0 de=1 
+R2F2metaECC, fresh, write, 33554432, 40183807, 33917556, 0, 100134656
+# BCH: u32 en=32901 de=663632 | path en=0 de=1 
+# [INFO]: op = read
+R2F2metaECC, aged, read, 1024, 2603, 0, 0, 693760
+# BCH: u32 en=0 de=19 | path en=0 de=11 
+R2F2metaECC, aged, read, 4096, 6059, 0, 0, 690688
+# BCH: u32 en=0 de=55 | path en=0 de=11 
+R2F2metaECC, aged, read, 32768, 38343, 0, 0, 662016
+# BCH: u32 en=0 de=391 | path en=0 de=11 
+R2F2metaECC, aged, read, 131072, 149031, 0, 0, 562944
+# BCH: u32 en=0 de=1543 | path en=0 de=11 
+R2F2metaECC, aged, read, 524288, 628179, 0, 0, 2280448
+# BCH: u32 en=0 de=10250 | path en=0 de=11 
+R2F2metaECC, aged, read, 1048576, 1254875, 0, 0, 1752064
+# BCH: u32 en=0 de=20490 | path en=0 de=11 
+R2F2metaECC, aged, read, 4194304, 5015051, 0, 0, 696320
+# BCH: u32 en=0 de=81930 | path en=0 de=11 
+R2F2metaECC, aged, read, 8388608, 10028619, 0, 0, 697600
+# BCH: u32 en=0 de=163850 | path en=0 de=11 
+R2F2metaECC, aged, read, 16777216, 20055755, 0, 0, 700928
+# BCH: u32 en=0 de=327690 | path en=0 de=11 
+R2F2metaECC, aged, read, 25165824, 30082891, 0, 0, 704000
+# BCH: u32 en=0 de=491530 | path en=0 de=11 
+R2F2metaECC, aged, read, 33554432, 40110027, 0, 0, 710656
+# BCH: u32 en=0 de=655370 | path en=0 de=11 
+# [INFO]: op = write
+R2F2metaECC, aged, write, 1024, 3975, 1215, 0, 693760
+# BCH: u32 en=6 de=23 | path en=0 de=21 
+R2F2metaECC, aged, write, 4096, 7431, 4287, 0, 690688
+# BCH: u32 en=6 de=59 | path en=0 de=21 
+R2F2metaECC, aged, write, 32768, 39771, 33267, 0, 662016
+# BCH: u32 en=34 de=402 | path en=0 de=21 
+R2F2metaECC, aged, write, 131072, 150651, 132627, 0, 562944
+# BCH: u32 en=130 de=1578 | path en=0 de=21 
+R2F2metaECC, aged, write, 524288, 660783, 548939, 2125824, 2280448
+# BCH: u32 en=1037 de=11305 | path en=0 de=21 
+R2F2metaECC, aged, write, 1048576, 1288527, 1078896, 2125824, 1752064
+# BCH: u32 en=1551 de=21674 | path en=0 de=21 
+R2F2metaECC, aged, write, 4194304, 5113540, 4277312, 4251648, 696320
+# BCH: u32 en=5153 de=84973 | path en=0 de=21 
+R2F2metaECC, aged, write, 8388608, 10253130, 8554316, 8503296, 697600
+# BCH: u32 en=10301 de=170095 | path en=0 de=21 
+R2F2metaECC, aged, write, 16777216, 20534566, 17108324, 17006592, 700928
+# BCH: u32 en=20597 de=340339 | path en=0 de=21 
+R2F2metaECC, aged, write, 25165824, 30819010, 25662332, 25509888, 704000
+# BCH: u32 en=30893 de=510583 | path en=0 de=21 
+R2F2metaECC, aged, write, 33554432, 41110558, 34216340, 34017280, 710656
+# BCH: u32 en=41189 de=680827 | path en=0 de=21 
+# [INFO]: op = read
+LFS_RS, fresh, read, 1024, 3072, 0, 0, 116914217
+# RS: data_page en=0 de=13
+LFS_RS, fresh, read, 4096, 7168, 0, 0, 116910872
+# RS: data_page en=0 de=32
+LFS_RS, fresh, read, 32768, 45312, 0, 0, 116882328
+# RS: data_page en=0 de=203
+LFS_RS, fresh, read, 131072, 183040, 0, 0, 116783762
+# RS: data_page en=0 de=820
+LFS_RS, fresh, read, 524288, 836608, 0, 0, 116389498
+# RS: data_page en=0 de=3751
+LFS_RS, fresh, read, 1048576, 1707520, 0, 0, 115864110
+# RS: data_page en=0 de=7657
+LFS_RS, fresh, read, 4194304, 7423232, 0, 0, 112711336
+# RS: data_page en=0 de=33288
+LFS_RS, fresh, read, 8388608, 15144704, 0, 0, 108507563
+# RS: data_page en=0 de=67913
+LFS_RS, fresh, read, 16777216, 30888960, 0, 0, 100100240
+# RS: data_page en=0 de=138515
+LFS_RS, fresh, read, 25165824, 52434432, 0, 0, 91692694
+# RS: data_page en=0 de=235131
+LFS_RS, fresh, read, 33554432, 65393920, 0, 0, 83285148
+# RS: data_page en=0 de=293246
+# [INFO]: op = write
+LFS_RS, fresh, write, 1024, 12032, 1792, 0, 116914217
+# RS: data_page en=8 de=53
+LFS_RS, fresh, write, 4096, 23808, 5632, 0, 116910872
+# RS: data_page en=25 de=106
+LFS_RS, fresh, write, 32768, 129536, 38400, 0, 116882328
+# RS: data_page en=172 de=580
+LFS_RS, fresh, write, 131072, 497920, 151552, 0, 116783762
+# RS: data_page en=679 de=2232
+LFS_RS, fresh, write, 524288, 2086400, 604160, 0, 116389498
+# RS: data_page en=2709 de=9356
+LFS_RS, fresh, write, 1048576, 4200192, 1207296, 0, 115864110
+# RS: data_page en=5413 de=18834
+LFS_RS, fresh, write, 4194304, 17382144, 4826624, 0, 112711336
+# RS: data_page en=21644 de=77946
+LFS_RS, fresh, write, 8388608, 35056128, 9652480, 0, 108507563
+# RS: data_page en=43284 de=157202
+LFS_RS, fresh, write, 16777216, 70705408, 19303936, 0, 100100240
+# RS: data_page en=86564 de=317064
+LFS_RS, fresh, write, 25165824, 112158976, 28955648, 0, 91692694
+# RS: data_page en=129845 de=502955
+LFS_RS, fresh, write, 33554432, 145024256, 38607360, 0, 83285148
+# RS: data_page en=173127 de=650332
+# [INFO]: op = read
+LFS_RS, aged, read, 1024, 4864, 0, 0, 192226
+# RS: data_page en=0 de=21
+LFS_RS, aged, read, 4096, 8960, 0, 0, 192449
+# RS: data_page en=0 de=40
+LFS_RS, aged, read, 32768, 47104, 0, 0, 192449
+# RS: data_page en=0 de=211
+LFS_RS, aged, read, 131072, 184832, 0, 0, 190219
+# RS: data_page en=0 de=828
+LFS_RS, aged, read, 524288, 838400, 0, 0, 192003
+# RS: data_page en=0 de=3759
+LFS_RS, aged, read, 1048576, 1709312, 0, 0, 191111
+# RS: data_page en=0 de=7665
+LFS_RS, aged, read, 4194304, 7425024, 0, 0, 186651
+# RS: data_page en=0 de=33296
+LFS_RS, aged, read, 8388608, 15146496, 0, 0, 180184
+# RS: data_page en=0 de=67921
+LFS_RS, aged, read, 16777216, 30890752, 0, 0, 164574
+# RS: data_page en=0 de=138523
+LFS_RS, aged, read, 25165824, 52436224, 0, 0, 152309
+# RS: data_page en=0 de=235140
+LFS_RS, aged, read, 33554432, 65395712, 0, 0, 139375
+# RS: data_page en=0 de=293254
+# [INFO]: op = write
+LFS_RS, aged, write, 1024, 2228224, 1792, 4096, 192226
+# RS: data_page en=8 de=9992
+LFS_RS, aged, write, 4096, 2236160, 5632, 8192, 192449
+# RS: data_page en=25 de=10027
+LFS_RS, aged, write, 32768, 2311168, 38400, 40960, 192449
+# RS: data_page en=172 de=10363
+LFS_RS, aged, write, 131072, 2575872, 151552, 151552, 190219
+# RS: data_page en=679 de=11550
+LFS_RS, aged, write, 524288, 3738112, 604160, 606208, 192003
+# RS: data_page en=2709 de=16762
+LFS_RS, aged, write, 1048576, 5287424, 1207296, 1208320, 191111
+# RS: data_page en=5413 de=23710
+LFS_RS, aged, write, 4194304, 15074816, 4826624, 4829184, 186651
+# RS: data_page en=21644 de=67600
+LFS_RS, aged, write, 8388608, 28225280, 9652480, 9654272, 180184
+# RS: data_page en=43284 de=126570
+LFS_RS, aged, write, 16777216, 54827520, 19303936, 19304448, 164574
+# RS: data_page en=86564 de=245863
+LFS_RS, aged, write, 25165824, 87230208, 28955648, 28958720, 152309
+# RS: data_page en=129845 de=391166
+LFS_RS, aged, write, 33554432, 111048448, 38607360, 38608896, 139375
+# RS: data_page en=173127 de=497975
+# [INFO]: op = read
+YAFFS_RS, fresh, read, 1024, 1536, 0, 0, 116914217
+# RS: data_page en=0 de=6
+YAFFS_RS, fresh, read, 4096, 5376, 0, 0, 116910649
+# RS: data_page en=0 de=24
+YAFFS_RS, fresh, read, 32768, 40704, 0, 0, 116877645
+# RS: data_page en=0 de=182
+YAFFS_RS, fresh, read, 131072, 162304, 0, 0, 116764138
+# RS: data_page en=0 de=727
+YAFFS_RS, fresh, read, 524288, 648704, 0, 0, 116310110
+# RS: data_page en=0 de=2908
+YAFFS_RS, fresh, read, 1048576, 1297152, 0, 0, 115704888
+# RS: data_page en=0 de=5816
+YAFFS_RS, fresh, read, 4194304, 5187328, 0, 0, 112074225
+# RS: data_page en=0 de=23261
+YAFFS_RS, fresh, read, 8388608, 10374656, 0, 0, 107232895
+# RS: data_page en=0 de=46523
+YAFFS_RS, fresh, read, 16777216, 20749056, 0, 0, 97550235
+# RS: data_page en=0 de=93045
+YAFFS_RS, fresh, read, 25165824, 31123200, 0, 0, 87867798
+# RS: data_page en=0 de=139565
+YAFFS_RS, fresh, read, 33554432, 41497600, 0, 0, 78185361
+# RS: data_page en=0 de=186087
+# [INFO]: op = write
+YAFFS_RS, fresh, write, 1024, 768, 2304, 0, 116914217
+# RS: data_page en=10 de=3
+YAFFS_RS, fresh, write, 4096, 6400, 6400, 0, 116910649
+# RS: data_page en=28 de=28
+YAFFS_RS, fresh, write, 32768, 47104, 44288, 0, 116877645
+# RS: data_page en=198 de=211
+YAFFS_RS, fresh, write, 131072, 186112, 174592, 0, 116764138
+# RS: data_page en=782 de=834
+YAFFS_RS, fresh, write, 524288, 741888, 695808, 0, 116310110
+# RS: data_page en=3120 de=3326
+YAFFS_RS, fresh, write, 1048576, 1483008, 1390592, 0, 115704888
+# RS: data_page en=6235 de=6650
+YAFFS_RS, fresh, write, 4194304, 5928960, 5558528, 0, 112074225
+# RS: data_page en=24926 de=26587
+YAFFS_RS, fresh, write, 8388608, 11856896, 11116288, 0, 107232895
+# RS: data_page en=49848 de=53169
+YAFFS_RS, fresh, write, 16777216, 23713536, 22231808, 0, 97550235
+# RS: data_page en=99694 de=106338
+YAFFS_RS, fresh, write, 25165824, 35570176, 33347072, 0, 87867798
+# RS: data_page en=149538 de=159507
+YAFFS_RS, fresh, write, 33554432, 47426048, 44462336, 0, 78185361
+# RS: data_page en=199382 de=212672
+# [INFO]: op = read
+YAFFS_RS, aged, read, 1024, 1536, 0, 0, 17972908
+# RS: data_page en=0 de=6
+YAFFS_RS, aged, read, 4096, 5376, 0, 0, 18019515
+# RS: data_page en=0 de=24
+YAFFS_RS, aged, read, 32768, 40704, 0, 0, 18397946
+# RS: data_page en=0 de=182
+YAFFS_RS, aged, read, 131072, 162304, 0, 0, 18374754
+# RS: data_page en=0 de=727
+YAFFS_RS, aged, read, 524288, 648704, 0, 0, 18271951
+# RS: data_page en=0 de=2908
+YAFFS_RS, aged, read, 1048576, 1297152, 0, 0, 18138374
+# RS: data_page en=0 de=5816
+YAFFS_RS, aged, read, 4194304, 5187328, 0, 0, 17330891
+# RS: data_page en=0 de=23261
+YAFFS_RS, aged, read, 8388608, 10374656, 0, 0, 16256031
+# RS: data_page en=0 de=46523
+YAFFS_RS, aged, read, 16777216, 20749056, 0, 0, 14101851
+# RS: data_page en=0 de=93045
+YAFFS_RS, aged, read, 25165824, 31123200, 0, 0, 11952131
+# RS: data_page en=0 de=139565
+YAFFS_RS, aged, read, 33554432, 41497600, 0, 0, 9849018
+# RS: data_page en=0 de=186087
+# [INFO]: op = write
+YAFFS_RS, aged, write, 1024, 3072, 2560, 2088960, 17972908
+# RS: data_page en=11 de=13
+YAFFS_RS, aged, write, 4096, 8192, 6656, 2150400, 18019515
+# RS: data_page en=29 de=36
+YAFFS_RS, aged, write, 32768, 43776, 44544, 2654208, 18397946
+# RS: data_page en=199 de=196
+YAFFS_RS, aged, write, 131072, 165376, 174848, 2764800, 18374754
+# RS: data_page en=784 de=741
+YAFFS_RS, aged, write, 524288, 651520, 696064, 3194880, 18271951
+# RS: data_page en=3121 de=2921
+YAFFS_RS, aged, write, 1048576, 1299968, 1390848, 3772416, 18138374
+# RS: data_page en=6236 de=5829
+YAFFS_RS, aged, write, 4194304, 5190400, 5558784, 7229440, 17330891
+# RS: data_page en=24927 de=23275
+YAFFS_RS, aged, write, 8388608, 10377472, 11116544, 11841536, 16256031
+# RS: data_page en=49849 de=46535
+YAFFS_RS, aged, write, 16777216, 20763904, 22244864, 21073920, 14101851
+# RS: data_page en=99752 de=93111
+YAFFS_RS, aged, write, 25165824, 31138560, 33360384, 30298112, 11952131
+# RS: data_page en=149598 de=139634
+YAFFS_RS, aged, write, 33554432, 41512960, 44476160, 39579648, 9849018
+# RS: data_page en=199444 de=186156

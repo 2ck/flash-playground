@@ -1,0 +1,27 @@
+# [INFO]: Flash size: 134217728 Bytes (2^27)
+# [INFO]: Number of pages (256 B): 524288 (2^19)
+# [INFO]: Number of sectors (4096 B): 32768 (2^15)
+# [INFO]: Supports byte-wise reads and byte-wise writes
+fs,run,op,size,B_r,B_w,B_e,B_free
+LFS_RS, fresh, mount, 0, 1024, 0, 0, 116915778
+# RS: data_page en=0 de=4
+LFS_RS, aged, mount, 0, 72448, 0, 0, 190219
+# RS: data_page en=0 de=324
+YAFFS_RS, fresh, mount, 0, 494848, 0, 0, 116533333
+# RS: data_page en=0 de=2219
+YAFFS_RS, aged, mount, 0, 8487680, 0, 0, 16157465
+# RS: data_page en=0 de=38061
+LFS, fresh, mount, 0, 1024, 0, 0, 134217216
+LFS, aged, mount, 0, 73472, 0, 0, 6400
+YAFFS, fresh, mount, 0, 421888, 0, 0, 133842944
+YAFFS, aged, mount, 0, 3205376, 0, 0, 11473920
+R2F2noECC, fresh, mount, 0, 135200, 0, 0, 134086144
+R2F2noECC, aged, mount, 0, 135200, 0, 0, 1313792
+R2F2metaECC, fresh, mount, 0, 266296, 0, 0, 133955584
+# BCH: u32 en=0 de=32703 | path en=0 de=0
+R2F2metaECC, aged, mount, 0, 266296, 0, 0, 695296
+# BCH: u32 en=0 de=33196 | path en=0 de=0
+R2F2fullECC, fresh, mount, 0, 266296, 0, 0, 133955584
+# BCH: u32 en=0 de=32703 | path en=0 de=0 | data_page en=0 de=0
+R2F2fullECC, aged, mount, 0, 266296, 0, 0, 995840
+# BCH: u32 en=0 de=33174 | path en=0 de=0 | data_page en=0 de=0

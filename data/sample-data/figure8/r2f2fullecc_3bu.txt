@@ -1,0 +1,50 @@
+make -C littlefs/ liblfs.a --eval CFLAGS+="-DLFS_DEFINES=../lfs_defines.h"
+make[1]: Entering directory '/Users/yck/code/gitstuff/flash-playground/littlefs'
+make[1]: 'liblfs.a' is up to date.
+make[1]: Leaving directory '/Users/yck/code/gitstuff/flash-playground/littlefs'
+make -C r2f2/ build/libr2f2.a --eval CFLAGS+="-DR2F2_LOG_LEVEL=LOGLV_INFO"
+make[1]: Entering directory '/Users/yck/code/gitstuff/r2f2'
+make[1]: 'build/libr2f2.a' is up to date.
+make[1]: Leaving directory '/Users/yck/code/gitstuff/r2f2'
+make -C xxHash libxxhash.a
+make[1]: Entering directory '/Users/yck/code/gitstuff/flash-playground/xxHash'
+make[1]: Leaving directory '/Users/yck/code/gitstuff/flash-playground/xxHash'
+mkdir -p build
+clang++ build/main.o build/spiffs/src/spiffs_cache.o build/spiffs/src/spiffs_check.o build/spiffs/src/spiffs_gc.o build/spiffs/src/spiffs_hydrogen.o build/spiffs/src/spiffs_nucleus.o build/NF2FS/NF2FS_code/NF2FS.o build/NF2FS/NF2FS_code/NF2FS_tree.o build/NF2FS/NF2FS_code/NF2FS_rw.o build/NF2FS/NF2FS_code/NF2FS_manage.o build/NF2FS/NF2FS_code/NF2FS_file.o build/NF2FS/NF2FS_code/NF2FS_dir.o build/NF2FS/NF2FS_code/NF2FS_head.o build/yaffs2/direct/yaffs_allocator.o build/yaffs2/direct/yaffs_attribs.o build/yaffs2/direct/yaffs_bitmap.o build/yaffs2/direct/yaffs_cache.o build/yaffs2/direct/yaffs_checkptrw.o build/yaffs2/direct/yaffs_ecc.o build/yaffs2/direct/yaffs_endian.o build/yaffs2/direct/yaffs_error.o build/yaffs2/direct/yaffs_guts.o build/yaffs2/direct/yaffs_hweight.o build/yaffs2/direct/yaffs_nameval.o build/yaffs2/direct/yaffs_nand.o build/yaffs2/direct/yaffs_packedtags1.o build/yaffs2/direct/yaffs_packedtags2.o build/yaffs2/direct/yaffs_summary.o build/yaffs2/direct/yaffs_tagscompat.o build/yaffs2/direct/yaffs_tagsmarshall.o build/yaffs2/direct/yaffs_verify.o build/yaffs2/direct/yaffs_yaffs1.o build/yaffs2/direct/yaffs_yaffs2.o build/yaffs2/direct/yaffsfs.o build/yaffs_glue.o build/libfec/rs.o xxHash/libxxhash.a -Llittlefs -llfs -lcpptrace -ldwarf  -lyaml-cpp -fsanitize=address -Lr2f2/build -lr2f2 -o build/flash-playground
+./build/flash-playground bench/fi_rnd.yaml
+# [INFO]: Flash size: 134217728 Bytes (2^27)
+# [INFO]: Number of pages (256 B): 524288 (2^19)
+# [INFO]: Number of sectors (4096 B): 32768 (2^15)
+# [INFO]: Supports byte-wise reads and byte-wise writes
+# [INFO]: flip_count = 1
+# [INFO]: repeat count 1000
+# [INFO]: flip_count = 2
+# [INFO]: repeat count 1000
+# [INFO]: flip_count = 3
+# [INFO]: repeat count 1000
+# [INFO]: flip_count = 4
+# [INFO]: repeat count 1000
+# [INFO]: flip_count = 5
+# [INFO]: repeat count 1000
+# [INFO]: flip_count = 10
+# [INFO]: repeat count 1000
+# [INFO]: flip_count = 20
+# [INFO]: repeat count 1000
+# [INFO]: flip_count = 50
+# [INFO]: repeat count 1000
+# [INFO]: flip_count = 100
+# [INFO]: repeat count 1000
+# [INFO]: flip_count = 200
+# [INFO]: repeat count 1000
+# [INFO]: flip_count = 500
+# [INFO]: repeat count 1000
+# [INFO]: flip_count = 1000
+# [INFO]: repeat count 1000
+# [INFO]: flip_count = 2000
+# [INFO]: repeat count 1000
+# [INFO]: flip_count = 5000
+# [INFO]: repeat count 1000
+# [INFO]: flip_count = 10000
+# [INFO]: repeat count 1000
+# FS_ERR_HASH: 'hash mismatch for file /sensor_6/log_47', ctx: {execute_action verify, execute_steps, repeat i=569, }
+# FS_ERR_HASH: 'hash mismatch for file /sensor_5/log_48', ctx: {execute_action verify, execute_steps, repeat i=583, }

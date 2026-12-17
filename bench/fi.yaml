@@ -1,0 +1,26 @@
+file_systems: [LFS, SPIFFS, YAFFS, NF2FS, R2F2]
+
+outputs: [classify]
+
+runs:
+  - name: "aged fs, SBU"
+    fixture:
+      type: preset
+      preset: aged
+    steps:
+      - foreach:
+          variable: location
+          values:
+            range: [0, 32767]
+            # range: [0, 2097151] # 256 KiB
+            # range: [0, 4194303] # 512 KiB
+            # range: [0, 134217727] # 16 MiB
+          steps:
+            - load_fixture
+            - flip_bit:
+                location: "${location}"
+                burst_length: 1
+            - measure:
+                - mount
+            - verify
+            - unmount

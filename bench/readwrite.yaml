@@ -1,0 +1,47 @@
+file_systems: [LFS, YAFFS, R2F2]
+
+variables:
+  file_sizes: [1K, 4K, 32K, 128K, 512K, 1M, 4M, 8M, 16M, 24M, 32M]
+
+outputs: [trace, csv]
+
+runs:
+  - name: "fresh"
+    steps:
+      - foreach:
+          variable: op
+          values: [read, write]
+          steps:
+            - foreach:
+                variable: file_size
+                values: "${file_sizes}"
+                steps:
+                  - chip_erase
+                  - mount
+                  - measure:
+                      - invoke:
+                          op: "${op}"
+                          size: "${file_size}"
+                  - verify
+                  - unmount
+
+  - name: "aged"
+    fixture:
+      type: preset
+      preset: aged
+    steps:
+      - foreach:
+          variable: op
+          values: [read, write]
+          steps:
+            - foreach:
+                variable: file_size
+                values: "${file_sizes}"
+                steps:
+                  - load_fixture
+                  - mount
+                  - measure:
+                      - invoke:
+                          op: "${op}"
+                          size: "${file_size}"
+                  - unmount

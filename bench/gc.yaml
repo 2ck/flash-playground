@@ -1,0 +1,48 @@
+variables:
+  iterations: 16
+  file_size: 131072
+  prefill: 90
+
+outputs: [trace, csv, heatmap]
+
+runs:
+  - name: prefilled
+
+    fixture:
+      type: fill_percent
+      prefill: "${prefill}"
+      keep: false
+
+    steps:
+      - mount
+
+      - measure:
+          - repeat:
+              count: "${iterations}"
+              steps:
+                - invoke:
+                    op: write
+                    size: "${file_size}"
+                    keep: false
+
+      - unmount
+
+  - name: empty
+
+    steps:
+      - mount
+
+      - repeat:
+          count: "${iterations}"
+          steps:
+            - measure:
+                - foreach:
+                    variable: file_size
+                    values: [1024, 4096, 131072]
+                    steps:
+                      - invoke:
+                          op: write
+                          size: "${file_size}"
+                          keep: false
+
+      - unmount

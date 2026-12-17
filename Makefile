@@ -1,8 +1,8 @@
 SRC = main.cpp
 OBJS = $(patsubst %.cpp, build/%.o, $(SRC))
 
-CXXFLAGS = -g -O0 -std=c++20
-CXXFLAGS += -Wall -Wextra -Wpedantic -Wdeprecated-copy-dtor -Wno-unused-parameter
+CXXFLAGS = -g -O0 -std=c++23
+# CXXFLAGS += -Wall -Wextra -Wpedantic -Wdeprecated-copy-dtor -Wno-unused-parameter
 CXXFLAGS += -I littlefs -I spiffs/src -I. -I NF2FS/NF2FS_code -I yaffs2/core -I yaffs2/direct
 CXXFLAGS += -MMD -MP
 
@@ -37,13 +37,24 @@ YAFFSFLAGS += -D__rtems__
 CFLAGS += $(YAFFSFLAGS)
 CXXFLAGS += $(YAFFSFLAGS)
 
+# FIXME
+CXXFLAGS += -I/nix/store/5v1xkmawlabkcf0gy4v5jy708pz5lcya-yaml-cpp-0.8.0/include
+
+CXXFLAGS += -IxxHash
+LDFLAGS += xxHash/libxxhash.a
+
+LIBFEC_SRC += libfec/rs.c
+LIBFEC_OBJS = $(patsubst %.c, build/%.o, $(LIBFEC_SRC))
+OBJS += $(LIBFEC_OBJS)
+CFLAGS += -I libfec
 
 DEPS = $(OBJS:.o=.d)
 
 CFLAGS += -g -O0 -std=c99 -I. -I NF2FS/NF2FS_code -I yaffs2/core -I yaffs2/direct
 
-LDFLAGS = -Llittlefs -llfs
+LDFLAGS += -Llittlefs -llfs
 LDFLAGS += -lcpptrace -ldwarf #-lz -lzstd -ldl
+LDFLAGS += -lyaml-cpp
 
 # BUG: unfixed NF2FS crashes without, because they sometimes use uninitialized
 # malloc memory (that is likely 0) as the size for further allocations. With
@@ -52,10 +63,13 @@ LDFLAGS += -lcpptrace -ldwarf #-lz -lzstd -ldl
 CFLAGS += -fsanitize=address
 LDFLAGS += -fsanitize=address
 
+CXXFLAGS += -I R2F2 -I R2F2/ecc/bch
+LDFLAGS += -LR2F2/build -lr2f2
+
 OUT = flash-playground
 all: $(OUT)
 
-$(OUT): $(OBJS) | littlefs
+$(OUT): $(OBJS) | littlefs r2f2 xxhash
 	mkdir -p build
 	$(CXX) $^ $(LDFLAGS) -o build/$@
 
@@ -68,16 +82,23 @@ build/%.o: %.cpp
 	$(CXX) $(CXXFLAGS) -c $< -o $@
 
 littlefs:
-	make -C littlefs/ liblfs.a CFLAGS+="-DLFS_DEFINES=../lfs_defines.h"
+	make -C littlefs/ liblfs.a --eval CFLAGS+="-DLFS_DEFINES=../lfs_defines.h"
+
+r2f2:
+	make -C R2F2/ build/libr2f2.a --eval CFLAGS+="-DR2F2_LOG_LEVEL=LOGLV_INFO"
+
+xxhash:
+	make -C xxHash libxxhash.a
 
 clean:
 	rm -rf build
 
 clean-all: clean
 	make -C littlefs/ clean
+	make -C R2F2/ clean
 
 run: $(OUT)
-	./build/$(OUT)
+	./build/$(OUT) $(ARGS)
 
 docker-build:
 	docker build . -t $(OUT)
@@ -90,4 +111,4 @@ docker-run: docker-build
 
 -include $(DEPS)
 
-.PHONY: all littlefs clean clean-all run docker-build docker-attach docker-run
+.PHONY: all littlefs clean clean-all run docker-build docker-attach docker-run r2f2 xxhash

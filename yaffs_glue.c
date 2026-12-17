@@ -19,11 +19,16 @@ void yaffsfs_free(void *ptr)
 #include "stdio.h"
 #include "assert.h"
 
+extern int yaffs_abort_bug;
+
 void yaffs_bug_fn(const char *file_name, int line_no)
 {
-    printf("yaffs bug detected %s:%d\n",
-        file_name, line_no);
-    assert(0);
+    /* fprintf(stderr, "yaffs bug detected %s:%d\n", */
+    /*     file_name, line_no); */
+
+    yaffs_abort_bug = 1;
+
+    /* assert(0); */
 }
 
 #include <errno.h>

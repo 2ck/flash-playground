@@ -10,3 +10,12 @@
 [submodule "NF2FS"]
 	path = NF2FS
 	url = https://github.com/2ck/NF2FS.git
+[submodule "xxHash"]
+	path = xxHash
+	url = https://github.com/Cyan4973/xxHash
+[submodule "libfec"]
+	path = libfec
+	url = https://github.com/ka9q/libfec.git
+[submodule "R2F2"]
+	path = R2F2
+	url = https://github.com/2ck/R2F2.git

@@ -25,6 +25,11 @@
               pkgs.cpptrace
               pkgs.libdwarf
               pkgs.flamegraph
+              pkgs.yaml-cpp
+
+              # local stuff for debugging
+              pkgs.cargo-flamegraph
+              pkgs.graphviz
             ];
             in
             {

@@ -1,0 +1,25 @@
+file_systems: [LFS, YAFFS, R2F2]
+
+outputs: [trace, csv]
+variables:
+  file_size: 0
+
+runs:
+  - name: "fresh"
+    steps:
+      - chip_erase
+      - mount
+      - unmount
+      - measure:
+          - mount
+      - unmount
+
+  - name: "aged"
+    fixture:
+      type: preset
+      preset: aged
+    steps:
+      - load_fixture
+      - measure:
+          - mount
+      - unmount

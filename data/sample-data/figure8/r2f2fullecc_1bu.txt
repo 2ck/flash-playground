@@ -1,0 +1,34 @@
+# [INFO]: Flash size: 134217728 Bytes (2^27)
+# [INFO]: Number of pages (256 B): 524288 (2^19)
+# [INFO]: Number of sectors (4096 B): 32768 (2^15)
+# [INFO]: Supports byte-wise reads and byte-wise writes
+# [INFO]: flip_count = 1
+# [INFO]: repeat count 1000
+# [INFO]: flip_count = 2
+# [INFO]: repeat count 1000
+# [INFO]: flip_count = 3
+# [INFO]: repeat count 1000
+# [INFO]: flip_count = 4
+# [INFO]: repeat count 1000
+# [INFO]: flip_count = 5
+# [INFO]: repeat count 1000
+# [INFO]: flip_count = 10
+# [INFO]: repeat count 1000
+# [INFO]: flip_count = 20
+# [INFO]: repeat count 1000
+# [INFO]: flip_count = 50
+# [INFO]: repeat count 1000
+# [INFO]: flip_count = 100
+# [INFO]: repeat count 1000
+# [INFO]: flip_count = 200
+# [INFO]: repeat count 1000
+# [INFO]: flip_count = 500
+# [INFO]: repeat count 1000
+# [INFO]: flip_count = 1000
+# [INFO]: repeat count 1000
+# [INFO]: flip_count = 2000
+# [INFO]: repeat count 1000
+# [INFO]: flip_count = 5000
+# [INFO]: repeat count 1000
+# [INFO]: flip_count = 10000
+# [INFO]: repeat count 1000

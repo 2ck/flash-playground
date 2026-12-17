@@ -1,0 +1,20 @@
+outputs: [classify]
+
+runs:
+  - name: "aged fs, SBU"
+    fixture:
+      type: preset
+      preset: aged
+    steps:
+      - foreach:
+          variable: location
+          values:
+            range: [0, 134217727] # 16 MiB
+          steps:
+            - load_fixture
+            - flip_bit:
+                location: "${location}"
+                burst_length: 1
+            - mount
+            - verify
+            - unmount

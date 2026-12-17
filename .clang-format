@@ -1,0 +1,12 @@
+BasedOnStyle: LLVM
+IndentWidth: 4
+TabWidth: 4
+UseTab: Never
+
+BreakBeforeBraces: Attach
+AllowShortFunctionsOnASingleLine: None
+
+InsertBraces: True
+
+IndentPPDirectives: AfterHash
+PPIndentWidth: 2

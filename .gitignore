@@ -12,6 +12,10 @@ compile_commands.json
 
 *.svg
 
+exp/
+*.dot
+*.dot.pdf
+
 *.projectile*
 *.ipynb_checkpoints
 

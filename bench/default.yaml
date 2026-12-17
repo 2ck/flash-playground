@@ -1,0 +1,29 @@
+file_systems: [LFS, SPIFFS, YAFFS]
+
+variables:
+  file_sizes: [4K, 16K, 128K]
+  ops: [read, write, compress]
+
+outputs: [csv, trace, flame, allocs]
+
+runs:
+  - name: default
+
+    steps:
+      - foreach:
+          variable: op
+          values: "${ops}"
+          steps:
+            - foreach:
+                variable: file_size
+                values: "${file_sizes}"
+                steps:
+                  - chip_erase
+                  - mount
+
+                  - measure:
+                      - invoke:
+                          op: "${op}"
+                          size: "${file_size}"
+
+                  - unmount

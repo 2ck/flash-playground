@@ -5,9 +5,8 @@
 
 #include "util/logger.hpp"
 
-// TODO: expand
 class FI {
-public:
+  public:
     enum event_type {
         BEFORE_READ,
         AFTER_READ,
@@ -21,7 +20,9 @@ public:
     // happen, or has just happened. Then we can choose to inject into the flash
     // itself, or into the "bus", aka the buffer being passed around, leaving
     // the flash unchanged.
-    void notify(event_type type, uint8_t* flash_loc, uint8_t* buf, size_t len) {
+    // NOTE: beware of the side effects of overwriting buf when it's the op
+    // destination
+    void notify(event_type type, uint8_t *flash_loc, uint8_t *buf, size_t len) {
         switch (type) {
         case BEFORE_READ:
             // FI in flash location before it is read
@@ -52,9 +53,11 @@ public:
         }
     }
 
-    void flip_bit(uint8_t* buf, size_t len, size_t bit_loc) {
+    void flip_bit(uint8_t *buf, size_t len, size_t bit_loc) {
         if (bit_loc <= len * 8) {
             buf[bit_loc / 8] ^= (1 << (bit_loc % 8));
+        } else {
+            LOG_ERR("loc %zu out of bounds", bit_loc);
         }
     }
 };

@@ -1,6 +1,6 @@
-FROM ubuntu:22.04 AS sysbase
+FROM ubuntu:26.04 AS sysbase
 
-ENV DEPS="build-essential gdb git cmake"
+ENV DEPS="build-essential gdb git cmake libyaml-cpp-dev"
 RUN apt-get update && apt-get install -y $DEPS
 
 # install cpptrace
