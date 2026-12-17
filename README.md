@@ -35,7 +35,7 @@ This requires [Brendan Gregg's flame graph scripts](https://github.com/brendangr
 Clone with submodules:
 
 ``` sh
-git clone --recursive git@github.com:2ck/flash-playground.git
+git clone --recursive git@github.com:2ck/flash-playground.git --branch fast27-ae
 ```
 
 Set up YAFFS (one time step):
